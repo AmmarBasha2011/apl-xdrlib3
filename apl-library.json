@@ -1,0 +1,20 @@
+{
+  "name": "xdrlib3",
+  "package": "xdrlib3",
+  "version": "1.0.0",
+  "title": "مكتبة xdrlib3 — مكتبة xdrlib3 للغة APL للغة APL",
+  "description": "مكتبة xdrlib3 للغة APL. كلمات عربية للغة APL تلف حزمة xdrlib3.",
+  "entry": "xdrlib3_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "xdrlib3"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "xdrlib3"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-xdrlib3"
+}
