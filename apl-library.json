@@ -3,7 +3,7 @@
  "package": "xdrlib3",
  "version": "1.0.0",
  "title": "مكتبة xdrlib3 للغة APL",
- "description": "مكتبة xdrlib3 للغة APL. كلمات عربية للغة APL تلف حزمة xdrlib3.",
+ "description": "ترميز بيانات XDR وفكّها بأسماء عربية: الحزم والأنواع.",
  "entry": "xdrlib3_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
